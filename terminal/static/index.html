@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#06090f">
+<title>LB Terminal · Paper trading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="static/app.css">
+<!--LB_STATIC-->
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="logo">LB</span><span class="brand-name">TERMINAL</span><span class="brand-sub">Systèmes de trading</span></div>
+  <nav id="nav" class="nav"></nav>
+  <div class="top-right">
+    <span class="paper-badge" title="Aucun ordre réel : tout est simulé">● PAPER · SIMULATION</span>
+    <span id="conn" class="conn off"><i></i><b>connexion…</b></span>
+    <span id="clock" class="clock mono">--:--:--</span>
+  </div>
+</header>
+<div class="paper-strip">Mode PAPER : argent fictif, aucun ordre réel n'est envoyé. Heures affichées : Paris.</div>
+<main id="view"><div class="loading"><div class="spinner"></div>Chargement des systèmes…</div></main>
+<footer class="foot"><span>LB Invest · Dashboard PAPER</span><span id="lastsync" class="mono"></span></footer>
+<script src="static/vendor/lightweight-charts.js"></script>
+<script src="static/app.js"></script>
+</body>
+</html>
