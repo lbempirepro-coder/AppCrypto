@@ -81,3 +81,23 @@ td{padding:8px;border-bottom:1px solid rgba(26,36,56,.6);white-space:nowrap}tr:h
 .note{color:var(--mut);font-size:12.5px;margin-top:10px;line-height:1.5}
 .foot{display:flex;justify-content:space-between;color:var(--dim);font-size:11.5px;padding:18px 20px 30px;max-width:1500px;margin:0 auto}
 @media(max-width:700px){main{padding:12px}.brand-sub,.clock{display:none}.topbar{flex-wrap:wrap;padding:8px 12px;gap:8px}.nav{order:3;flex-basis:100%}.kpis{grid-template-columns:repeat(2,1fr)}.chart{height:260px}.sys-card .eq{font-size:24px}.paper-badge{font-size:10px}}
+
+/* ---- temps réel ---- */
+.conn.warn i{background:var(--am)}.conn.warn b{color:var(--am)}
+.ticker{display:flex;gap:10px;align-items:stretch;overflow-x:auto;padding:8px 20px;border-bottom:1px solid var(--line);background:rgba(8,12,20,.8);scrollbar-width:none}
+.ticker::-webkit-scrollbar{display:none}
+.tk{display:flex;align-items:center;gap:9px;padding:5px 11px;border:1px solid var(--line);border-radius:10px;background:var(--panel);white-space:nowrap;transition:background .5s}
+.tk .tn{font-weight:700;font-size:11px;letter-spacing:.08em;color:var(--mut)}.tk .tp{font-size:13px;font-weight:600}
+.tk .tsp{width:60px;height:18px}
+.tk.up{animation:tkup 1s ease-out}.tk.down{animation:tkdn 1s ease-out}
+@keyframes tkup{0%{background:rgba(25,211,138,.28)}100%{background:var(--panel)}}@keyframes tkdn{0%{background:rgba(255,77,109,.28)}100%{background:var(--panel)}}
+.tk.src .tp{font-size:11px;color:var(--dim);font-weight:500}
+.kpi .sub{font-size:11px;color:var(--dim);margin-top:1px;min-height:0}
+.kpi .v.up{animation:vup 1.1s ease-out}.kpi .v.down{animation:vdn 1.1s ease-out}
+.eq.up{animation:vup 1.1s ease-out}.eq.down{animation:vdn 1.1s ease-out}
+@keyframes vup{0%{text-shadow:0 0 14px rgba(25,211,138,.9)}100%{text-shadow:none}}@keyframes vdn{0%{text-shadow:0 0 14px rgba(255,77,109,.9)}100%{text-shadow:none}}
+.eqsub{font-size:12px;margin-bottom:2px}
+.tag.livec{color:var(--cy);border-color:rgba(56,214,255,.4);background:rgba(56,214,255,.08);animation:glow2 2s ease-in-out infinite}
+@keyframes glow2{50%{box-shadow:0 0 10px rgba(56,214,255,.45)}}
+.agent.flash{animation:agflash 1.4s ease-out}@keyframes agflash{0%{background:linear-gradient(180deg,rgba(56,214,255,.18),var(--panel))}100%{background:linear-gradient(180deg,var(--panel2),var(--panel))}}
+@media(max-width:700px){.ticker{padding:6px 10px;gap:6px}.tk{padding:4px 8px;gap:6px}.tk .tsp{width:36px}}
